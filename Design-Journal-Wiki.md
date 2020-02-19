@@ -19,5 +19,9 @@ This week, I wanted to see if players can feel a sense of urgency inside a huge 
 
 * Is there any changes tot he environment you'd like to make? Any mechanics you'd want to add/remove?
 
+* Should I have multiple AI enemies? or just one?
 
+* Should the player know where its enemies are located?
+
+* Should the player be able to attack its opponent(s)?
 
