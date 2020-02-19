@@ -17,7 +17,7 @@ This week, I wanted to see if players can feel a sense of urgency inside a huge 
 
 * Do you want to explore around or rather are you focused on only looking for a cactus inside a green environment?
 
-* Is there any changes tot he environment you'd like to make? Any mechanics you'd want to add/remove?
+* Is there any changes to the environment you'd like to make? Any mechanics you'd want to add/remove?
 
 * Should I have multiple AI enemies? or just one?
 
